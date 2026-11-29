@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Carousel Design</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #171717;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 25px;
+}
+
+.container {
+    border: 2px solid white;
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 95vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    border: 2px solid white;
+    border-radius: 12px;
+    height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.card {
+    border: 2px solid white;
+    border-radius: 12px;
+    width: 26%;
+    height: 360px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card h2 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.card p {
+    font-size: 28px;
+    margin-top: 15px;
+}
+
+.card button {
+    margin-top: auto;
+    background: #263f66;
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.footer {
+    border: 2px solid white;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 30px;
+    padding: 15px;
+    margin-top: auto;
+}
+
+/* Mobile view */
+@media (max-width: 600px) {
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .header {
+        height: 200px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        Carousel
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>youtube</h2>
+            <p>card</p>
+            <button>watch now</button>
+        </div>
+
+        <div class="card">
+            <h2>youtube</h2>
+            <p>card</p>
+            <button>watch now</button>
+        </div>
+
+        <div class="card">
+            <h2>youtube</h2>
+            <p>card</p>
+            <button>watch now</button>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        copyright - Yourname
+    </div>
+
+</div>
+
+</body>
+</html>
